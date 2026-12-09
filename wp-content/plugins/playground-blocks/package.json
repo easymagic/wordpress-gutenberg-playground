@@ -1,0 +1,27 @@
+{
+  "name": "playground-blocks",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Custom Gutenberg blocks for the WordPress practice playground.",
+  "license": "GPL-2.0-or-later",
+  "engines": {
+    "node": ">=22.22.0"
+  },
+  "scripts": {
+    "build": "wp-scripts build",
+    "start": "wp-scripts start",
+    "lint:js": "wp-scripts lint-js",
+    "lint:css": "wp-scripts lint-style",
+    "format": "wp-scripts format"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^37.3.0"
+  },
+  "dependencies": {
+    "@wordpress/block-editor": "^20.2.0",
+    "@wordpress/blocks": "^17.3.0",
+    "@wordpress/components": "^45.1.0",
+    "@wordpress/i18n": "^7.3.0",
+    "@wordpress/server-side-render": "^7.3.0"
+  }
+}

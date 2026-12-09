@@ -1,0 +1,43 @@
+# Local secrets. Copy .env.example to .env.
+.env
+.env.*
+!.env.example
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Logs
+*.log
+npm-debug.log*
+
+# WordPress runtime files, if they ever land in the working tree.
+# Core, uploads, and the database stay in Docker named volumes.
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/cache/
+wp-content/backup*/
+wp-content/debug.log
+wp-content/advanced-cache.php
+wp-content/object-cache.php
+wp-content/db.php
+
+# Plugins and themes installed by WP-CLI live in the Docker volume.
+# If you later bind-mount all of wp-content, keep only our code.
+wp-content/plugins/*
+!wp-content/plugins/playground-blocks/
+!wp-content/plugins/playground-blocks/**
+
+wp-content/themes/*
+!wp-content/themes/playground-tt5-child/
+!wp-content/themes/playground-tt5-child/**
+
+wp-content/mu-plugins/*
+!wp-content/mu-plugins/playground-public-store.php
+
+# Dependencies. Keep this last so it still ignores node_modules
+# inside the plugin after the un-ignore rules above.
+node_modules/
