@@ -1,0 +1,91 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "playground/testimonial",
+  "version": "1.0.0",
+  "title": "Testimonial",
+  "category": "playground",
+  "icon": "format-quote",
+  "description": "A quote card with a heading, text, author, and image.",
+  "keywords": ["testimonial", "quote", "review", "card"],
+  "textdomain": "playground-blocks",
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "source": "html",
+      "selector": ".playground-testimonial__heading",
+      "default": "A short heading"
+    },
+    "quote": {
+      "type": "string",
+      "source": "html",
+      "selector": ".playground-testimonial__quote",
+      "default": "The block editor is React, plus a schema and a save step."
+    },
+    "author": {
+      "type": "string",
+      "source": "html",
+      "selector": ".playground-testimonial__author",
+      "default": "Alex Rivera"
+    },
+    "role": {
+      "type": "string",
+      "source": "html",
+      "selector": ".playground-testimonial__role",
+      "default": "Frontend lead"
+    },
+    "mediaId": {
+      "type": "number"
+    },
+    "mediaUrl": {
+      "type": "string",
+      "source": "attribute",
+      "selector": ".playground-testimonial__image",
+      "attribute": "src"
+    },
+    "mediaAlt": {
+      "type": "string",
+      "source": "attribute",
+      "selector": ".playground-testimonial__image",
+      "attribute": "alt",
+      "default": ""
+    },
+    "mediaWidth": {
+      "type": "number"
+    },
+    "mediaHeight": {
+      "type": "number"
+    },
+    "alignment": {
+      "type": "string",
+      "default": "left"
+    },
+    "backgroundColor": {
+      "type": "string",
+      "default": "#f3efe4"
+    },
+    "textColor": {
+      "type": "string",
+      "default": "#1e1a17"
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": ["wide", "full"],
+    "anchor": true
+  },
+  "example": {
+    "attributes": {
+      "heading": "A calm quote",
+      "quote": "Custom blocks feel familiar when you already know React.",
+      "author": "Alex Rivera",
+      "role": "Frontend lead",
+      "alignment": "left",
+      "backgroundColor": "#f3efe4",
+      "textColor": "#1e1a17"
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}
